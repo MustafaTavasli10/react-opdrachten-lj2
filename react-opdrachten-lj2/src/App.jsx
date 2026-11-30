@@ -2,6 +2,7 @@
 import './App.css'
 import Movie from './components/Movie'
 import Navbar from './components/Navbar'
+import ProductList from './components/ProductList'
 
 function App() {
   
@@ -11,6 +12,7 @@ function App() {
       <Navbar/>
       <h1>hello world</h1>
       <Movie/>
+      <ProductList/>
     </>
   )
 }
