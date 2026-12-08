@@ -1,20 +1,22 @@
-
-import './App.css'
-import Layout from './assets/components/Layout';
-import Header from './assets/components/Header';
-import BookList from './assets/components/BookList';
+import { BrowserRouter, Route, Routes } from 'react-router';
+import About from './src/pages/About';
+import Contact from './src/pages/Contact';
+import Home from './src/pages/Home';
+import Navigation from './src/pages/Navigation';
+import NoPage from './src/pages/NoPage';
 
 function App() {
-
- 
   return (
-    <>
-    <Layout>
-    <Header/>
-    <BookList/>
-    </Layout>
-    </>
-  )
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route index element={<Home />} />
+        <Route path="/about" element={<Navigation />} />
+        <Route path="*" element={<NoPage />} />
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
