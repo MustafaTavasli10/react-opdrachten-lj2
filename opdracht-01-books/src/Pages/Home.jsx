@@ -1,12 +1,12 @@
 
-import './App.css'
-import Layout from './assets/components/Layout';
-import Header from './assets/components/Header';
-import BookList from './assets/components/BookList';
+import '../App.css'
+import Layout from '../assets/components/Layout';
+import Header from '../assets/components/Header';
+import BookList from '../assets/components/BookList';
 
-function App() {
 
- 
+
+ const Home = () => {
   return (
     <>
     <Layout>
@@ -14,8 +14,9 @@ function App() {
     <BookList/>
     </Layout>
     </>
-  )
-}
+  );
+};
 
-export default App
+
+export default Home;
 

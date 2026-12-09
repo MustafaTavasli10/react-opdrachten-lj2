@@ -1,9 +1,9 @@
 import { BrowserRouter, Route, Routes } from 'react-router';
-import About from './src/pages/About';
-import Contact from './src/pages/Contact';
-import Home from './src/pages/Home';
-import Navigation from './src/pages/Navigation';
-import NoPage from './src/pages/NoPage';
+import About from './Pages/About';
+import Contact from './Pages/Contact';
+import Home from './Pages/Home';
+import Navigation from './Pages/Navigation';
+import NoPage from './Pages/NoPage';
 
 function App() {
   return (
