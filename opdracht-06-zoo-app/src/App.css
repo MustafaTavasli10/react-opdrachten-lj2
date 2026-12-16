@@ -1,42 +1,133 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f3dfb8;
+  color: #65451f;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.home-page {
+  min-height: 100vh;
+  padding-top: 12px;
+}
+
+.home-page h1 {
+  margin: 0 0 22px;
+  color: #7a4518;
+  font-size: 20px;
+  line-height: 1.2;
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.animal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 220px);
+  justify-content: center;
+  gap: 10px 12px;
+  max-width: 684px;
+  margin: 0 auto;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.animal-card {
+  height: 120px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #d7d0c3;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(78, 55, 24, 0.08);
+  cursor: pointer;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.animal-card img {
+  display: block;
+  width: 100%;
+  height: 82px;
+  object-fit: cover;
+  border-bottom: 1px solid #e8e2d7;
 }
 
-.card {
-  padding: 2em;
+.animal-card h2 {
+  height: 38px;
+  padding: 9px 8px 0;
+  color: #674718;
+  font-size: 12px;
+  line-height: 1;
+  text-align: left;
 }
 
-.read-the-docs {
-  color: #888;
+.detail-page {
+  display: flex;
+  min-height: 100vh;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 12px;
+}
+
+.detail-card {
+  width: 360px;
+  min-height: 390px;
+  overflow: hidden;
+  border: 1px solid #d7d0c3;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 3px 10px rgba(78, 55, 24, 0.12);
+  text-align: center;
+}
+
+.detail-card img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #e8e2d7;
+}
+
+.detail-card h1 {
+  margin: 0 12px 11px;
+  color: #754312;
+  font-size: 24px;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.detail-card p {
+  color: #6b4c2a;
+  font-size: 12px;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.detail-card .detail-meta {
+  margin: 0 16px 7px;
+}
+
+.detail-card .detail-description {
+  margin: 10px 20px 0;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.detail-card button {
+  display: block;
+  height: 28px;
+  margin: 12px auto 12px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 3px;
+  background: #ea7b2c;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.detail-card button:hover {
+  background: #d96b20;
 }
